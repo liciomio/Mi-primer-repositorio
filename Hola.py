@@ -1,1 +1,1 @@
-print("Primera versión: saludo ")
+print("Versión 2: ¡Hola, mundo!")
